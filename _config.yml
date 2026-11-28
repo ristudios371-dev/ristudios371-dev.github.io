@@ -1,0 +1,6 @@
+title: RiStudios
+description: Privacy policies for RiStudios games
+theme: jekyll-theme-primer
+exclude:
+  - README.md
+  - LICENSE
