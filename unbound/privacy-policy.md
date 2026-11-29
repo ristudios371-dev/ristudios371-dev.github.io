@@ -5,7 +5,7 @@ permalink: /unbound/privacy-policy/
 
 # UNBOUND — Privacy Policy
 
-**Last updated: 28 November 2026**
+**Last updated: 29 November 2026**
 
 UNBOUND (package name: `com.ristudios.unbound`) is a mobile game developed and published by RiStudios ("we", "us", or "our").
 
